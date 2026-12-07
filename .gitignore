@@ -1,0 +1,14 @@
+outputs/
+*.duckdb
+*.duckdb.wal
+*.db
+*.parquet
+*.csv
+*.csv.gz
+.venv/
+__pycache__/
+Rplots.pdf
+.Rhistory
+.env
+.DS_Store
+~$*

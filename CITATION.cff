@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+title: "ecmo-ldh-mimic: analysis code for \"Serial Lactate Dehydrogenase and Short-Term Mortality in Adults Receiving Extracorporeal Membrane Oxygenation\""
+abstract: "Analysis code and statistical analysis plan for a single-center retrospective cohort study in MIMIC-IV v3.1 of time-updated lactate dehydrogenase (LDH) and death in adults supported with extracorporeal membrane oxygenation (ECMO). The primary analysis is a time-dependent Cox model of death on ECMO with LDH lagged 24 hours; the key secondary analysis is a logistic generalized estimating equation for death 24 to 48 hours after each ECMO day's last LDH. No patient data are included; users obtain MIMIC-IV from PhysioNet."
+type: software
+authors:
+  - family-names: Landry
+    given-names: Thomas Christian
+    orcid: "https://orcid.org/0009-0009-1802-9673"
+    affiliation: "Legacy Salmon Creek Medical Center, Vancouver, WA, USA"
+  - family-names: Kim
+    given-names: Youjin
+    orcid: "https://orcid.org/0009-0007-0889-4669"
+    affiliation: "Legacy Salmon Creek Medical Center, Vancouver, WA, USA"
+  - family-names: Wang
+    given-names: Jenny Si Han
+    affiliation: "Division of Biomedical Engineering, Oregon Health and Science University, Portland, OR, USA"
+  - family-names: Asoluka
+    given-names: Progress
+    affiliation: "Legacy Salmon Creek Medical Center, Vancouver, WA, USA"
+  - family-names: Shatzel
+    given-names: Joseph J.
+    affiliation: "Division of Hematology and Medical Oncology, Oregon Health and Science University, Portland, OR, USA"
+license: MIT
+repository-code: "https://github.com/thomas-landry/ecmo-ldh-mimic"
+keywords:
+  - extracorporeal membrane oxygenation
+  - lactate dehydrogenase
+  - hemolysis
+  - mortality
+  - time-dependent covariate
+  - MIMIC-IV
