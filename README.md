@@ -1,5 +1,7 @@
 # Serial Lactate Dehydrogenase and Short-Term Mortality in Adults Receiving ECMO
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24953190.svg)](https://doi.org/10.5281/zenodo.24953190)
+
 Analysis code and statistical analysis plan for a single-center retrospective cohort study of serial lactate dehydrogenase (LDH) in adults receiving extracorporeal membrane oxygenation (ECMO), using MIMIC-IV v3.1 (Beth Israel Deaconess Medical Center, Boston, 2008 to 2022).
 
 We hypothesized that a high or rising LDH on ECMO marks a patient at higher short-term risk of death. The study asks two main questions:
